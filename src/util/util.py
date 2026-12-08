@@ -106,10 +106,35 @@ def combine_ufs_means(ufs_experiments_list: list[str],
     for this_experiment in ufs_experiments_list:
         # this_filename = f"experiments/phase_1/{this_experiment}/atm_monthly.zarr"
 
-        this_data_reader = dr.getDataReader(datasource='UFS',
-                                            experiment=this_experiment,
-                                            # filename=this_filename,
-                                            model='atm')
+        if this_experiment == 'beta':
+
+            initmonth = kwargs.get('initmonths', None)
+            if initmonth is None:
+                raise ValueError("If selecting 'beta' as a member, then specify initmonths=5, e.g.")
+
+            # The AWS bucket stores beta forecasts in init-named directories
+            initmonths_beta1 = (3, 4, 5, 6, 7, 8)
+            initmonths_beta2 = (9, 10)
+            initmonths_beta3 = (11,)
+
+            if initmonth in initmonths_beta1:
+                this_ufs_experiment = 'beta1'
+            elif initmonth in initmonths_beta2:
+                this_ufs_experiment = 'beta2'
+            elif initmonth in initmonths_beta3:
+                this_ufs_experiment = 'beta3'
+
+            # Convert 3 to '03'
+            this_initmonth = str(initmonth).zfill(2)
+            this_filename = f"experiments/{this_ufs_experiment}/reforecast/{this_initmonth}/atm_monthly.zarr"
+
+            this_data_reader = dr.getDataReader(datasource='UFS', filename=this_filename, model='atm')
+            this_data_reader.model = this_ufs_experiment
+        else:
+            this_data_reader = dr.getDataReader(datasource='UFS',
+                                                experiment=this_experiment,
+                                                # filename=this_filename,
+                                                model='atm')
 
         data_reader_list.append(this_data_reader)
 
@@ -131,8 +156,8 @@ def combine_ufs_means(ufs_experiments_list: list[str],
 
         # Get the dataset
         this_ds = retrieve_ufs_dataset(this_dr, ufs_var, time_range, members, region=region, **kwargs)
-        this_ds = this_ds.assign_coords(member=('member', [this_member]))
 
+        this_ds = this_ds.assign_coords(member=('member', [this_member]))
         this_ds = this_ds.rename_vars({ufs_var: ufs_vars_list[0]})
 
         # If there is only 1 lat/lon value, then flatten. Beware of possible risks.
