@@ -5,6 +5,7 @@
 #  Purpose: Define assorted utilitarian functions.
 # ---------------------------------------------------------------------------------------------------------------------
 
+import copy
 import numpy as np
 import pandas as pd
 import xarray as xr
@@ -102,8 +103,13 @@ def combine_ufs_means(ufs_experiments_list: list[str],
     Merge the ensemble means of multiple UFS models together into 1 dataset
     In the merged dataset, each model will have a 'member' coordinate
     '''
+
+    experiments_list = copy.copy(ufs_experiments_list)
+
     data_reader_list = []
-    for this_experiment in ufs_experiments_list:
+    for i in range(len(experiments_list)):
+
+        this_experiment = experiments_list[i]
         # this_filename = f"experiments/phase_1/{this_experiment}/atm_monthly.zarr"
 
         if this_experiment == 'beta':
@@ -123,6 +129,8 @@ def combine_ufs_means(ufs_experiments_list: list[str],
                 this_ufs_experiment = 'beta2'
             elif initmonth in initmonths_beta3:
                 this_ufs_experiment = 'beta3'
+
+            experiments_list[i] = this_ufs_experiment
 
             # Convert 3 to '03'
             this_initmonth = str(initmonth).zfill(2)
@@ -144,7 +152,7 @@ def combine_ufs_means(ufs_experiments_list: list[str],
     for i in range(len(data_reader_list)):
 
         this_dr = data_reader_list[i]
-        this_member = ufs_experiments_list[i]
+        this_member = experiments_list[i]
         ufs_var = None
 
         for this_var in ufs_vars_list:
