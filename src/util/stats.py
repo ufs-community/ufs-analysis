@@ -1457,8 +1457,8 @@ def plot_acc_heatmap(ufs_da: xr.DataArray,
 
     # Insert values into mesh
     for this_acc in accs.keys():
-        skill_mesh[:, this_acc] = accs[this_acc]
-        p_mesh[:, this_acc] = ps[this_acc]
+        skill_mesh[:, this_acc-1] = accs[this_acc]
+        p_mesh[:, this_acc-1] = ps[this_acc]
 
     # Initialize figure
     fig, ax = plt.subplots(figsize=(7, 5), dpi=dpi)
@@ -1469,7 +1469,7 @@ def plot_acc_heatmap(ufs_da: xr.DataArray,
 
     # Define tick marks.  We engage in a little tick-mark fudgery for extra readability.
     # x - calendar months 1-12
-    xtick_values = np.arange(1, 14) + 0.5
+    xtick_values = np.arange(1, 14) - 0.5
     xtick_labels = [str(this) for this in np.arange(1, 14)]
 
     # y - leads 0-11
@@ -1479,9 +1479,6 @@ def plot_acc_heatmap(ufs_da: xr.DataArray,
     # Set ticks
     plt.xticks(ticks=xtick_values, labels=xtick_labels)
     plt.yticks(ticks=ytick_values, labels=ytick_labels)
-
-    # Set range
-    plt.xlim(1, 13)
 
     # Set title and labels
     title = title.strip()  # strip white space
@@ -1508,6 +1505,9 @@ def plot_acc_heatmap(ufs_da: xr.DataArray,
                 ax.text(text_x, text_y, f"{acc_val:.1f}",
                         ha='center', va='center',
                         color='black', fontweight='light', fontsize=8)
+
+    # Set range
+    plt.xlim(0, 12)
 
     # Done with work
     return plt
