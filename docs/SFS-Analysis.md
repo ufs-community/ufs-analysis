@@ -1,7 +1,7 @@
 ---
 title: "Seasonal Forecast System (SFS)"
 ---
-
+Click drop-down menu to display analysis notebooks
 <details>
   <summary>ENSO Analysis</summary>
 
