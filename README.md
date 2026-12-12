@@ -8,7 +8,7 @@ Here, you can explore community-driven analysis of reforecasts with experimental
 - <b>[MRW: Medium Range Weather](docs/MRW-Analysis.md)</b>
 
 <b>Documentation:</b>
-- View <b>SFS</b> documentation <b>[here](https://vlab.noaa.gov/web/osti-modeling/seasonal-forecast-system "https://vlab.noaa.gov/web/osti-modeling/seasonal-forecast-system")</b>
-- View <b>S2S</b> documentation <b>[here](https://wpo.noaa.gov/s2s/ "https://wpo.noaa.gov/s2s/")</b>
-- View <b>MRW</b> documentation <b>[here](https://ufs.epic.noaa.gov/application-release-archive/medium-range-weather/ "https://ufs.epic.noaa.gov/application-release-archive/medium-range-weather/")</b>
-- Learn more about the Unified Forecast System <b>[here](https://www.ufs.epic.noaa.gov/about/ "https://www.ufs.epic.noaa.gov/about/")</b>
+- View <b>SFS</b> documentation <b>[here](https://vlab.noaa.gov/web/osti-modeling/seasonal-forecast-system "https://vlab.noaa.gov/web/osti-modeling/seasonal-forecast-system")</b>.
+- View <b>S2S</b> documentation <b>[here](https://wpo.noaa.gov/s2s/ "https://wpo.noaa.gov/s2s/")</b>.
+- View <b>MRW</b> documentation <b>[here](https://ufs.epic.noaa.gov/application-release-archive/medium-range-weather/ "https://ufs.epic.noaa.gov/application-release-archive/medium-range-weather/")</b>.
+- Learn more about the <b>Unified Forecast System</b> <b>[here](https://www.ufs.epic.noaa.gov/about/ "https://www.ufs.epic.noaa.gov/about/")</b>.
