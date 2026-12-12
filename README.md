@@ -4,8 +4,7 @@ Here, you can explore community-driven analysis of reforecasts with experimental
 
 
 
-- SFS documentation [here](https://vlab.noaa.gov/web/osti-modeling/seasonal-forecast-system "https://vlab.noaa.gov/web/osti-modeling/seasonal-forecast-system")
-- S2S documentation [here](https://wpo.noaa.gov/s2s/ "https://wpo.noaa.gov/s2s/")
-- MRW documentation [here](https://ufs.epic.noaa.gov/application-release-archive/medium-range-weather/ "https://ufs.epic.noaa.gov/application-release-archive/medium-range-weather/")
-
-Learn more about the <b>Unified Forecast System [here](https://www.ufs.epic.noaa.gov/about/ "https://www.ufs.epic.noaa.gov/about/")</b>.
+- View SFS documentation [here](https://vlab.noaa.gov/web/osti-modeling/seasonal-forecast-system "https://vlab.noaa.gov/web/osti-modeling/seasonal-forecast-system")
+- View S2S documentation [here](https://wpo.noaa.gov/s2s/ "https://wpo.noaa.gov/s2s/")
+- View MRW documentation [here](https://ufs.epic.noaa.gov/application-release-archive/medium-range-weather/ "https://ufs.epic.noaa.gov/application-release-archive/medium-range-weather/")
+- Learn more about the Unified Forecast System [here](https://www.ufs.epic.noaa.gov/about/ "https://www.ufs.epic.noaa.gov/about/")
