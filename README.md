@@ -1,6 +1,6 @@
 <b>Welcome the UFS Model Evaluation Dashboard!</b><br>
 
-Here, you can explore community-driven analysis of reforecasts with experimental versions of UFS applications.  This dashboard focuses on three UFS applications:
+Here, you can explore community-driven analysis of reforecasts with experimental versions of UFS applications.  This dashboard focuses on three UFS applications: Seasonal Forecast System, Sub-seasonal to Seasonal, and Medium Range Weather.
 
 Navigate to analysis notebooks:
 - <b>[SFS: Seasonal Forecast System](docs/SFS-Analysis.md)</b>
