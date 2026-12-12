@@ -16,7 +16,9 @@ class UFS_DataReader(DataReader):
     WINDS = [
         {'U_WIND': 'uprs', 'V_WIND': 'vprs'},
         {'U_WIND': 'u', 'V_WIND': 'v'},
-        {'U_WIND': 'u10m', 'V_WIND': 'v10m'}
+        {'U_WIND': 'u10m', 'V_WIND': 'v10m'},
+        {'U_WIND': 'u200', 'V_WIND': 'v200'},
+        {'U_WIND': 'u850', 'V_WIND': 'v850'}
     ]
 
     '''Concrete: Reads and contains UFS datasets.'''
