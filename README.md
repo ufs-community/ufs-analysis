@@ -3,9 +3,9 @@ Welcome the UFS Model Evaluation Dashboard!<br>
 Here, you can explore community-driven analysis of reforecasts with experimental versions of UFS applications.  This dashboard focuses on three UFS applications:
 
 <b>Analysis:</b>
-- Seasonal Forecast System (SFS)
-- Sub-seasonal to Seasonal (S2S)
-- Medium Range Weather (MRW)
+- [SFS: Seasonal Forecast System](docs/SFS-Analysis.md)
+- [S2S: Sub-seasonal to Seasonal](docs/S2S-Analysis.md)
+- [MRW: Medium Range Weather](docs/MRW-Analysis.md)
 
 <b>Documentation:</b>
 - View SFS documentation [here](https://vlab.noaa.gov/web/osti-modeling/seasonal-forecast-system "https://vlab.noaa.gov/web/osti-modeling/seasonal-forecast-system")
